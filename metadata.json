@@ -1,0 +1,5 @@
+{
+  "name": "Frozen AI Wardrobe",
+  "description": "A magical AI-powered virtual try-on application using Nano Banana models. Upload photos, generate clothes, and visualize the look in a Frozen-themed interface.",
+  "requestFramePermissions": []
+}
